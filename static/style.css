@@ -1,0 +1,99 @@
+/* --- ESTILOS ADICIONALES PARA HERRAMIENTAS (AGREGAR AL FINAL) --- */
+
+/* Botón de Herramientas */
+.tools-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-color);
+    cursor: pointer;
+    padding: 0 10px 0 0; 
+    transition: color 0.2s;
+}
+
+.tools-btn:hover {
+    color: var(--accent-color);
+}
+
+/* Menú Flotante de Herramientas */
+.tools-menu {
+    position: absolute;
+    bottom: 80px; /* Ajuste para que esté sobre la barra de búsqueda */
+    left: 40px;
+    background-color: var(--surface-color);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    padding: 10px 0;
+    z-index: 100;
+    min-width: 200px;
+}
+
+.tool-option {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    color: var(--text-color);
+    cursor: pointer;
+    transition: background-color 0.15s;
+    font-size: 0.95em;
+}
+
+.tool-option:hover {
+    background-color: var(--hover-color);
+}
+
+.tool-option svg {
+    margin-right: 10px;
+    color: var(--accent-color);
+}
+
+/* Estilo para el apunte creado */
+.created-document {
+    background-color: #383838; /* Un color de fondo diferente para el apunte */
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 10px;
+    border-left: 5px solid var(--accent-color);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    position: relative;
+    max-width: 90%;
+}
+
+.document-title {
+    font-size: 1.2em;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 8px;
+}
+
+.document-content {
+    font-size: 0.9em;
+    white-space: pre-wrap; /* Mantiene el formato y los saltos de línea */
+    color: #ccc;
+    margin-bottom: 15px;
+}
+
+.document-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.document-actions button {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.document-actions button:hover {
+    background-color: #5558ff; /* Tono más oscuro de accent-color */
+}
+
+/* Estilos de la barra de búsqueda para que se alinee con el botón de herramientas */
+.search-group {
+    display: flex;
+    align-items: center;
+    padding: 5px 10px; /* Ajuste si es necesario */
+}
